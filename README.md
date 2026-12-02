@@ -1,40 +1,39 @@
 # NATURALABS CAMERA CONFIG 1.1.0
 
-Generador local de prompts cinematográficos para web/PWA y escritorio Windows con Electron.
+A local cinematic prompt builder for the web/PWA and Windows desktop (Electron).
 
-## Incluye
-- Biblioteca ampliada de cuerpos de cámara (ARRI, RED, Sony, Canon, Blackmagic, Panavision y película).
-- Biblioteca ampliada de ópticas esféricas, anamórficas, vintage y zoom.
-- Controles de sensor/formato, relación de aspecto, focal, apertura, FPS, obturación, ISO/EI y balance de blancos.
-- Controles de foco, soporte/movimiento, ciencia de color, textura/grano, curva de contraste y altas luces.
-- Generador de prompts, copia, guardado local, presets, configuraciones e historial.
-- Importación y exportación de setups en JSON.
-- PWA instalable; persistencia local en el navegador.
+## Features
+- Expanded camera body library (ARRI, RED, Sony, Canon, Blackmagic, Panavision, and film cameras).
+- Expanded spherical, anamorphic, vintage, and zoom lens library.
+- Sensor/format, aspect ratio, focal length, aperture, frame rate, shutter, ISO/EI, and white balance controls.
+- Focus, camera support/movement, color science, texture/grain, contrast curve, and highlight controls.
+- Cinematic prompt generator, copy, local saving, presets, configurations, and history.
+- JSON setup import and export.
+- Installable PWA; data persists locally in the browser.
 
-## Requisitos
-Node.js 20 o superior y npm.
+## Requirements
+Node.js 20 or later and npm.
 
-## Desarrollo
+## Development
 ```bash
 npm install
 npm run dev
 ```
 
-## Compilar la web/PWA
+## Build the web app/PWA
 ```bash
 npm run build
 npm run preview
 ```
-Publicar el contenido de `dist/` en un hosting HTTPS para habilitar instalación PWA y service worker.
+Deploy the contents of `dist/` to an HTTPS host to enable PWA installation and the service worker.
 
-## Aplicación Windows
-En Windows:
+## Windows app
+On Windows:
 ```bash
 npm install
 npm run dist:win
 ```
-El instalador NSIS se genera en `release/`.
-También se incluye `.github/workflows/build-windows.yml` para compilar el instalador en GitHub Actions.
+The NSIS installer is generated in `release/`. The `.github/workflows/build-windows.yml` workflow can also build it through GitHub Actions.
 
-## Datos
-Las configuraciones, presets e historial se guardan en el almacenamiento local del navegador/dispositivo. Exportá los setups JSON para hacer copias de seguridad o transferirlos.
+## Data
+Configurations, presets, and history are stored in the browser/device's local storage. Export JSON setups to back them up or transfer them.
